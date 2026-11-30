@@ -1,0 +1,23 @@
+package com.datastructures;
+
+import com.datastructures.arrays.MyArray;
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main {
+    public static void main(String[] args) {
+
+        System.out.printf("Hello and welcome! In this project, we will be exploring various data structures and algorithms in Java.%n");
+
+        MyArray myArray = new MyArray(5);
+
+        myArray.insert(0,10);
+        myArray.insert(1,5);
+        myArray.insert(2,15);
+
+        System.out.println("After inserting elements are:");
+        myArray.displayArrayElements();
+
+
+    }
+}
