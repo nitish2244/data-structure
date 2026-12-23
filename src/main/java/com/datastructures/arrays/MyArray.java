@@ -31,4 +31,19 @@ public class MyArray {
         arr[index] = value;
         size++;
     }
+
+    public void delete(int index){
+
+        if(index<0 || index>size){
+            throw new IndexOutOfBoundsException("Index: " + index + ", Size: " + size);
+        }
+
+        for(int i = index; i<size; i++){
+
+            arr[i] = arr[i+1];
+        }
+        size--;
+
+    }
+
 }

@@ -18,6 +18,11 @@ public class Main {
         System.out.println("After inserting elements are:");
         myArray.displayArrayElements();
 
+        int index = 9;
+        myArray.delete(index);
+        System.out.println("After deleting element at index "+index+", elements are:");
+        myArray.displayArrayElements();
+
 
     }
 }
