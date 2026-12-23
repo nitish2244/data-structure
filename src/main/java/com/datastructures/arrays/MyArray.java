@@ -38,7 +38,7 @@ public class MyArray {
             throw new IndexOutOfBoundsException("Index: " + index + ", Size: " + size);
         }
 
-        for(int i = index; i<size; i++){
+        for(int i = index; i<size-1; i++){
 
             arr[i] = arr[i+1];
         }

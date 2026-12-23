@@ -14,11 +14,13 @@ public class Main {
         myArray.insert(0,10);
         myArray.insert(1,5);
         myArray.insert(2,15);
+        myArray.insert(3,20);
+        myArray.insert(4,25);
 
         System.out.println("After inserting elements are:");
         myArray.displayArrayElements();
 
-        int index = 9;
+        int index = 2;
         myArray.delete(index);
         System.out.println("After deleting element at index "+index+", elements are:");
         myArray.displayArrayElements();
