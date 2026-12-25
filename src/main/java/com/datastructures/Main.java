@@ -1,7 +1,6 @@
 package com.datastructures;
 
 import com.datastructures.arrays.MyArray;
-
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
@@ -25,6 +24,16 @@ public class Main {
         System.out.println("After deleting element at index "+index+", elements are:");
         myArray.displayArrayElements();
 
+        myArray.update(1, 50);
+        System.out.println("After updating element at index 1, elements are:");
+        myArray.displayArrayElements();
 
+        myArray.search(15);
+
+        int highestValue = myArray.highestValue();
+        System.out.println("The highest value in the array is: " + highestValue);
+
+        int lowestValue = myArray.lowestValue();
+        System.out.println("The lowest value in the array is: " + lowestValue);
     }
 }
